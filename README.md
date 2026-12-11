@@ -2,7 +2,23 @@
 
 > Real-time U.S. disease surveillance — CDC data, no login required.
 
+> **Status: Work in progress.** This repository currently contains the public showcase page
+> (`index.html`). The live dashboard it describes is still under development and is run by the
+> author locally; see the roadmap below.
+
 **[→ View Showcase](https://lsaiko.github.io/contagionwatcher/)**
+
+---
+
+## Roadmap
+
+- **Move to cloud hosting so it runs without the author's desktop.** Today the live dashboard
+  is served from the author's own machine (the "Open Live Dashboard" button on the showcase
+  page points to `http://localhost/public`), so it is only reachable while that machine is on.
+  Moving it to a cloud server is planned; no hosting work has been done yet.
+- Items on the showcase page's own improvement list (more diseases, county-level data,
+  wastewater signals, disease detail pages, historical charts, alert subscriptions) are ideas,
+  not committed features.
 
 ---
 
